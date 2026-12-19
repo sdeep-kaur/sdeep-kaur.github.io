@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sukhdeep Kaur | Open-Source Contributor</title>
+<style>
+  :root {
+    --bg: #fdeef3;
+    --bg-alt: #fce3ec;
+    --card: #ffffff;
+    --ink: #3a1f2b;
+    --ink-soft: #6e4a5a;
+    --accent: #d6336c;
+    --accent-soft: #f5a3c2;
+    --border: #f3c6d8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+  nav {
+    border-bottom: 1px solid var(--border);
+    background: var(--bg);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  nav .wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 24px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 14px;
+  }
+  nav a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    margin-left: 18px;
+  }
+  nav a:hover { color: var(--accent); }
+  nav .brand { font-weight: 700; color: var(--ink); }
+
+  header.hero {
+    padding: 64px 0 32px;
+  }
+  header.hero h1 {
+    font-size: 44px;
+    margin: 0 0 6px;
+    letter-spacing: -0.5px;
+  }
+  header.hero p.role {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: var(--ink-soft);
+    font-size: 16px;
+    margin: 0 0 20px;
+  }
+  .meta-row {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13px;
+    color: var(--ink-soft);
+  }
+  .meta-row a { color: var(--accent); text-decoration: none; }
+  .meta-row a:hover { text-decoration: underline; }
+
+  section { padding: 36px 0; border-top: 1px solid var(--border); }
+  section h2 {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 13px;
+    color: var(--accent);
+    margin: 0 0 20px;
+  }
+
+  .stats {
+    display: flex;
+    gap: 32px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+  .stats div { text-align: left; }
+  .stats .num { font-size: 28px; font-weight: 700; color: var(--accent); font-family: Georgia, serif; }
+  .stats .label { font-size: 12px; color: var(--ink-soft); }
+
+  .entry { margin-bottom: 26px; }
+  .entry .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .entry .title { font-weight: 700; font-size: 17px; }
+  .entry .title a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--accent-soft); }
+  .entry .title a:hover { color: var(--accent); }
+  .entry .tag {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 11px;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: var(--bg-alt);
+    color: var(--accent);
+    border: 1px solid var(--border);
+  }
+  .entry .tag.merged { background: #fce3ec; color: #b5003c; }
+  .entry .tag.open { background: #fff6f9; color: var(--ink-soft); }
+  .entry p { margin: 6px 0 0; color: var(--ink-soft); font-size: 15px; }
+  .entry .repo {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 12px;
+    color: var(--ink-soft);
+  }
+
+  .project-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px;
+  }
+  .project-card h3 { margin: 0 0 8px; font-size: 20px; }
+  .project-card p { margin: 0 0 12px; color: var(--ink-soft); }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; }
+  .chip {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 11px;
+    background: var(--bg-alt);
+    color: var(--ink-soft);
+    border: 1px solid var(--border);
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+
+  .skills { display: flex; gap: 10px; flex-wrap: wrap; }
+  .skills span {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13px;
+    padding: 6px 14px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--ink);
+  }
+
+  footer {
+    padding: 40px 0 60px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13px;
+    color: var(--ink-soft);
+    border-top: 1px solid var(--border);
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <span class="brand">Sukhdeep Kaur</span>
+    <div>
+      <a href="#who">Who I Am</a>
+      <a href="#contributions">Contributions</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <header class="hero">
+    <h1>Sukhdeep Kaur</h1>
+    <p class="role">Open-Source Contributor &middot; Early-Career Software Engineer</p>
+    <div class="meta-row">
+      <a href="https://github.com/sdeep-kaur" target="_blank">github.com/sdeep-kaur</a>
+    </div>
+  </header>
+
+  <section id="who">
+    <h2>Who I Am</h2>
+    <p>
+      I'm early in my software engineering path and building my track record in the open,
+      one real bug at a time. My process is simple: reproduce the issue first, write a test
+      that proves it, then ship the fix. I'm mostly working in Python, TypeScript, and Angular,
+      and I've been sending pull requests into established, actively maintained projects rather
+      than only building toy repos &mdash; it's a slower way to grow a portfolio, but every fix
+      here is real and reviewed by someone else.
+    </p>
+    <br>
+    <div class="stats">
+      <div>
+        <div class="num">9</div>
+        <div class="label">pull requests opened</div>
+      </div>
+      <div>
+        <div class="num">4</div>
+        <div class="label">merged</div>
+      </div>
+      <div>
+        <div class="num">3</div>
+        <div class="label">languages</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contributions">
+    <h2>Contributions</h2>
+
+    <div class="entry">
+      <div class="top">
+        <span class="title"><a href="https://github.com/transmute-app/transmute/pull/401" target="_blank">CSV to HTML encoding fix</a></span>
+        <span class="tag merged">merged</span>
+      </div>
+      <div class="repo">transmute-app/transmute &middot; #401</div>
+      <p>CSV to HTML conversion was mangling non-ASCII text because of the wrong fallback encoding in the HTML parser.</p>
+    </div>
+
+    <div class="entry">
+      <div class="top">
+        <span class="title"><a href="https://github.com/transmute-app/transmute/pull/404" target="_blank">Fix wrong file deleted on cleanup</a></span>
+        <span class="tag merged">merged</span>
+      </div>
+      <div class="repo">transmute-app/transmute &middot; #404</div>
+      <p>Deleting a completed conversion was removing the wrong file instead of the original.</p>
+    </div>
+
+    <div class="entry">
+      <div class="top">
+        <span class="title"><a href="https://github.com/kaushikharsh99/skemora/pull/137" target="_blank">Tensor metadata annotation</a></span>
+        <span class="tag merged">merged</span>
+      </div>
+      <div class="repo">kaushikharsh99/skemora &middot; #137</div>
+      <p>Annotated local <code>.safetensors</code> tensors with layer, module, and category metadata.</p>
+    </div>
+
+    <div class="entry">
+      <div class="top">
+        <span class="title"><a href="https://github.com/ordewell/ordewell/pull/446" target="_blank">Open chat links in default browser</a></span>
+        <span class="tag merged">merged</span>
+      </div>
+      <div class="repo">ordewell/ordewell &middot; #446</div>
+      <p>Left-clicked chat links were not opening in the system default browser.</p>
+    </div>
+
+    <div class="entry">
+      <div class="top">
+        <span class="title"><a href="https://github.com/Parsl/parsl/pull/4203" target="_blank">Future state race condition</a></span>
+        <span class="tag open">in review</span>
+      </div>
+      <div class="repo">Parsl/parsl &middot; #4203</div>
+      <p>A completed future was stopping <code>set_bad_state_and_fail_all</code> from running for the rest of the batch.</p>
+    </div>
+
+    <div class="entry">
+      <div class="top">
+        <span class="title"><a href="https://github.com/openziti/ziti-console/pull/1048" target="_blank">Double URL-encoded date filter</a></span>
+        <span class="tag open">in review</span>
+      </div>
+      <div class="repo">openziti/ziti-console &middot; #1048</div>
+      <p>The "Created At" datetime filter was silently failing because the date was being URL-encoded twice.</p>
+    </div>
+
+    <div class="entry">
+      <div class="top">
+        <span class="title"><a href="https://github.com/NixOS/nixos-homepage/pull/2198" target="_blank">Accessibility: heading level fix</a></span>
+        <span class="tag open">in review</span>
+      </div>
+      <div class="repo">NixOS/nixos-homepage &middot; #2198</div>
+      <p>Fixed a skipped heading level on the Backing page that broke screen-reader navigation.</p>
+    </div>
+
+    <div class="entry">
+      <div class="top">
+        <span class="title"><a href="https://github.com/zulip/zulip/pull/40999" target="_blank">Sidebar DM name clamping</a></span>
+        <span class="tag open">in review</span>
+      </div>
+      <div class="repo">zulip/zulip &middot; #40999</div>
+      <p>Fixed clamped multi-line DM names bleeding below their row in the left sidebar.</p>
+    </div>
+
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Marigold</h3>
+      <p>
+        A private cycle tracker and daily safety check-in &mdash; fully local, no server,
+        no account, nothing sold. Built after noticing most period-tracking apps hand your
+        health data to a backend you don't control.
+      </p>
+      <div class="chips">
+        <span class="chip">HTML</span>
+        <span class="chip">Local-first</span>
+        <span class="chip">Privacy-focused</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>Python</span>
+      <span>TypeScript</span>
+      <span>Angular</span>
+      <span>Debugging &amp; root-causing</span>
+      <span>Test-first fixes</span>
+      <span>Reading unfamiliar codebases</span>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <h2 style="color:var(--accent); font-size:13px; letter-spacing:1.5px; text-transform:uppercase; margin-bottom:14px;">Contact</h2>
+    <p>
+      GitHub: <a href="https://github.com/sdeep-kaur" target="_blank">github.com/sdeep-kaur</a><br>
+      Portfolio: <a href="https://sdeep-kaur.github.io/" target="_blank">sdeep-kaur.github.io</a>
+    </p>
+  </footer>
+
+</div>
+</body>
+</html>
